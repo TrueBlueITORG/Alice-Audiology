@@ -628,10 +628,10 @@
       <div style="display: flex; flex-direction: column; gap: 16px;">
         <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 42px; color: #2F1316;">Common questions</h2>
         <div style="display: flex; flex-direction: column; gap: 12px;">
-          <div style="background: #FFFFFF; border: 1px solid #E6D9CC; border-radius: 6px; padding: 26px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 24px; font-size: 18px; color: #2F1316; cursor: pointer;"><span>How long does a fitting appointment take?</span><span style="color: #A8461D; font-size: 24px;">+</span></div>
-          <div style="background: #FFFFFF; border: 1px solid #E6D9CC; border-radius: 6px; padding: 26px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 24px; font-size: 18px; color: #2F1316; cursor: pointer;"><span>Can I trial a hearing aid before I commit?</span><span style="color: #A8461D; font-size: 24px;">+</span></div>
-          <div style="background: #FFFFFF; border: 1px solid #E6D9CC; border-radius: 6px; padding: 26px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 24px; font-size: 18px; color: #2F1316; cursor: pointer;"><span>Do you service devices bought elsewhere?</span><span style="color: #A8461D; font-size: 24px;">+</span></div>
-          <div style="background: #FFFFFF; border: 1px solid #E6D9CC; border-radius: 6px; padding: 26px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 24px; font-size: 18px; color: #2F1316; cursor: pointer;"><span>What if I live remotely and can't visit often?</span><span style="color: #A8461D; font-size: 24px;">+</span></div>
+          <div style="background: #FFFFFF; border: 1px solid #E6D9CC; border-radius: 6px;"><div onClick="{{ toggleFaq1 }}" role="button" aria-expanded="{{ faq1Open }}" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 24px; font-size: 18px; color: #2F1316; cursor: pointer;"><span>How long does a fitting appointment take?</span><span style="color: #A8461D; font-size: 24px; line-height: 1;">{{ faq1Icon }}</span></div><div style="display: {{ faq1Display }}; padding: 0 24px 22px;"><p style="margin: 0; font-size: 17px; line-height: 1.7; color: #4A403C;">Allow about an hour to an hour and a half. We program the hearing aids to your prescription using real-ear measurement, check the fit and comfort, and show you how to put them in, clean and charge them, and pair them with your phone. We then book a follow-up a week or two later to fine-tune them once you've worn them in everyday life.</p></div></div>
+          <div style="background: #FFFFFF; border: 1px solid #E6D9CC; border-radius: 6px;"><div onClick="{{ toggleFaq2 }}" role="button" aria-expanded="{{ faq2Open }}" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 24px; font-size: 18px; color: #2F1316; cursor: pointer;"><span>Can I trial a hearing aid before I commit?</span><span style="color: #A8461D; font-size: 24px; line-height: 1;">{{ faq2Icon }}</span></div><div style="display: {{ faq2Display }}; padding: 0 24px 22px;"><p style="margin: 0; font-size: 17px; line-height: 1.7; color: #4A403C;">Yes. In most cases we can arrange a trial so you can wear the hearing aids at home, at work and out and about before you decide. We'll explain the trial terms for the device you're considering, including any costs, before you start, and we fine-tune them along the way so you get a fair test.</p></div></div>
+          <div style="background: #FFFFFF; border: 1px solid #E6D9CC; border-radius: 6px;"><div onClick="{{ toggleFaq3 }}" role="button" aria-expanded="{{ faq3Open }}" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 24px; font-size: 18px; color: #2F1316; cursor: pointer;"><span>Do you service devices bought elsewhere?</span><span style="color: #A8461D; font-size: 24px; line-height: 1;">{{ faq3Icon }}</span></div><div style="display: {{ faq3Display }}; padding: 0 24px 22px;"><p style="margin: 0; font-size: 17px; line-height: 1.7; color: #4A403C;">Yes. As an independent clinic we work with all the major manufacturers, so in most cases we can clean, check, adjust and arrange repairs for your hearing aids wherever you bought them. Bring the device in with any paperwork or warranty details you have, and we'll let you know your options.</p></div></div>
+          <div style="background: #FFFFFF; border: 1px solid #E6D9CC; border-radius: 6px;"><div onClick="{{ toggleFaq4 }}" role="button" aria-expanded="{{ faq4Open }}" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 24px; font-size: 18px; color: #2F1316; cursor: pointer;"><span>What if I live remotely and can't visit often?</span><span style="color: #A8461D; font-size: 24px; line-height: 1;">{{ faq4Icon }}</span></div><div style="display: {{ faq4Display }}; padding: 0 24px 22px;"><p style="margin: 0; font-size: 17px; line-height: 1.7; color: #4A403C;">Let us know when you book and we'll plan around your trip, fitting as much as we can into one visit, such as testing, fitting and adjustments. Between visits, give us a call on (08) 8952 3110: many questions, supply orders and troubleshooting can be sorted over the phone, and we'll plan your reviews around when you're next in town.</p></div></div>
         </div>
       </div>
     </div>
@@ -1253,7 +1253,7 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;tagline&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Hear your world and what matters most&quot;,&quot;Reconnect your life through Sound&quot;,&quot;Where Better Hearing Begins&quot;],&quot;default&quot;:&quot;Hear your world and what matters most&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Home hero&quot;}}">
 class Component extends DCLogic {
-  state = { page: "home", menu: false, drawer: false, w: typeof window !== "undefined" ? window.innerWidth : 1440 };
+  state = { page: "home", menu: false, drawer: false, faq: 0, w: typeof window !== "undefined" ? window.innerWidth : 1440 };
 
   componentDidMount() {
     this._onResize = () => this.setState({ w: window.innerWidth });
@@ -1263,7 +1263,7 @@ class Component extends DCLogic {
   componentWillUnmount() { window.removeEventListener("resize", this._onResize); }
 
   go(p) {
-    this.setState({ page: p, menu: false, drawer: false });
+    this.setState({ page: p, menu: false, drawer: false, faq: 0 });
     if (typeof window !== "undefined") window.scrollTo({ top: 0 });
   }
 
@@ -1278,6 +1278,23 @@ class Component extends DCLogic {
       tagline: this.props.tagline ?? "Hear your world and what matters most",
       menuDisplay: this.state.menu ? "flex" : "none",
       toggleMenu: () => this.setState((s) => ({ menu: !s.menu })),
+
+      toggleFaq1: () => this.setState((s) => ({ faq: s.faq === 1 ? 0 : 1 })),
+      faq1Open: this.state.faq === 1 ? "true" : "false",
+      faq1Display: this.state.faq === 1 ? "block" : "none",
+      faq1Icon: this.state.faq === 1 ? "−" : "+",
+      toggleFaq2: () => this.setState((s) => ({ faq: s.faq === 2 ? 0 : 2 })),
+      faq2Open: this.state.faq === 2 ? "true" : "false",
+      faq2Display: this.state.faq === 2 ? "block" : "none",
+      faq2Icon: this.state.faq === 2 ? "−" : "+",
+      toggleFaq3: () => this.setState((s) => ({ faq: s.faq === 3 ? 0 : 3 })),
+      faq3Open: this.state.faq === 3 ? "true" : "false",
+      faq3Display: this.state.faq === 3 ? "block" : "none",
+      faq3Icon: this.state.faq === 3 ? "−" : "+",
+      toggleFaq4: () => this.setState((s) => ({ faq: s.faq === 4 ? 0 : 4 })),
+      faq4Open: this.state.faq === 4 ? "true" : "false",
+      faq4Display: this.state.faq === 4 ? "block" : "none",
+      faq4Icon: this.state.faq === 4 ? "−" : "+",
 
       deskNav: compact ? "none" : "flex",
       burger: compact ? "inline-flex" : "none",
